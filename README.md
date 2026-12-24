@@ -13,5 +13,5 @@ Arrow keys / WASD. Press **P** to pause and **R** to restart. Your best score is
 ## Project
 
 - Game type: Steer a dune buggy through rocks and collect fuel cells.
-- Source: `index.html` (self-contained HTML, CSS, and JavaScript)
+- Source: `index.html` (self-contained browser technologies)
 - License: MIT
